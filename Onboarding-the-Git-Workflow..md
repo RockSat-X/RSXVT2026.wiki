@@ -42,7 +42,7 @@ We're now almost ready to make a "commit".
 >
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/c1563039-1aaf-4448-8a12-59a6204b161e" width="80%"></kbd></p>
 >
-> If there were new commits made on the RSX2026 repository since you cloned it,
+> If there were new commits made on the RSXVT2026 repository since you cloned it,
 > you can "pull" them to be downloaded.
 >
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/65226a5a-db25-4a97-bcd3-cd1c7bcee447" width="80%"></kbd></p>
@@ -58,7 +58,7 @@ Go ahead and press the big blue "commit" button.
 
 > [!CAUTION]
 > If you see a warning about not having write access,
-> then this means you are not currently added as a collaborator of the RSX2026 repository.
+> then this means you are not currently added as a collaborator of the RSXVT2026 repository.
 > Contact a team lead to have you be added.
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/cf227d0e-f87b-4f6e-8712-b1269bf2c045" width="80%"></kbd></p>
 
@@ -91,7 +91,7 @@ know that it is just a barrier for quality control.
 >
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/81a24654-a372-415f-969f-dcc96eaf8dc6" width="80%"></kbd></p>
 >
-> This means there were updates to the RSX2026 repository on the `main` branch
+> This means there were updates to the RSXVT2026 repository on the `main` branch
 > since the time you clone the repository to your local machine
 > (see [Git Conflicts](#git-conflicts)).
 >
@@ -149,7 +149,7 @@ this file is only on the branch you made but not on the default `main` branch (y
 
 To get it be on the `main` branch,
 we perform a pull request.
-Go to the "Pull requests" page of the RSX2026 repository.
+Go to the "Pull requests" page of the RSXVT2026 repository.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/32e6c548-cf49-4b87-b42d-35ddbeb8f5ef" width="80%"></kbd></p>
 
@@ -175,7 +175,7 @@ and assignees (e.g. anyone who'd be responsible for answering questions on the t
 
 The one you'd care most about are the reviewers you (or someone else) assign to the pull request.
 They'll be the person that can offically approve your pull request
-so your commits can be merged into the `main` branch of the RSX2026 repository.
+so your commits can be merged into the `main` branch of the RSXVT2026 repository.
 The reviewers will typically be your team lead,
 but need not be;
 any of your fellow engineers can approve your pull request.
