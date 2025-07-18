@@ -1,6 +1,6 @@
 If you have questions about the project or things you'd like to see improved upon,
 it's best to create a ticket on GitHub.
-This is done through the "Issues" tab on the page of the RSX2026 repository.
+This is done through the "Issues" tab on the page of the RSXVT2026 repository.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/7903e11f-ec8d-401f-a5c6-61cad62713d9" width="80%"></kbd></p>
 
