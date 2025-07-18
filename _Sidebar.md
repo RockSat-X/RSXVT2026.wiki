@@ -1,3 +1,5 @@
+# [Home.](https://github.com/RockSat-X/RSXVT2026/wiki/Home)
+
 # Etiquette.
 #### :small_orange_diamond: [Don't Track Junk Files.](https://github.com/RockSat-X/RSXVT2026/wiki/Don't-Track-Junk-Files.)
 #### :small_orange_diamond: [Don't Track Chunky Files.](https://github.com/RockSat-X/RSXVT2026/wiki/Don't-Track-Chunky-Files.)
