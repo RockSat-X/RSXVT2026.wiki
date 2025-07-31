@@ -215,3 +215,11 @@ Anyways, let's check GitHub and see if that introduction file you made is now up
 <img width="740" height="700" alt="image" src="https://github.com/user-attachments/assets/a0576142-2bc9-48cf-bc10-c5e49cd4cc6a" />
 
 <img width="630" height="569" alt="image" src="https://github.com/user-attachments/assets/d5f2d2f6-8407-48a9-971a-3bab7924533c" />
+
+<img width="848" height="707" alt="image" src="https://github.com/user-attachments/assets/3fa8d749-1cba-4eca-8abc-f35d03bf54ef" />
+
+<img width="1022" height="674" alt="image" src="https://github.com/user-attachments/assets/29e57f58-40d7-4501-9602-20911f7ecfd3" />
+
+<img width="780" height="308" alt="image" src="https://github.com/user-attachments/assets/2502fc9f-2345-4567-bf0c-0efc435a292c" />
+
+<img width="766" height="311" alt="image" src="https://github.com/user-attachments/assets/4ad8c4ea-aae7-41ef-b527-56697a0ce493" />
