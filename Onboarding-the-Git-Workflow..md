@@ -40,6 +40,12 @@ For now, we don't have to worry about it.
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/630fce61-7b94-4681-ad09-4e708d05f0d3" width="600px"></kbd></p>&nbsp;
 
 
+You might also get a pop-up about having to request an evaluation manually;
+just open the link and copy-paste the certificate.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/68f1287d-b7cf-4312-b3da-0fd544dd9b44" width="600px"></kbd></p>&nbsp;
+
+
 Select your privacy preferences if you like that kind of stuff.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/032ef349-b090-4e86-9451-5cac7883eadc" width="600px"></kbd></p>&nbsp;
@@ -60,14 +66,145 @@ Install the repository to your desired location.
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/99097f1a-b24c-47bb-84b9-b2a1a2825f56" width="600px"></kbd></p>&nbsp;
 
 
-After that, you should be blessed with a layout that look something like this:
+After that, you should be blessed with a layout that look something like this.
+Note that in the bottom-right corner,
+we can go ahead and configure our GitHub access for SmartGit.
 
-<p align="center"><kbd><img src="https://github.com/user-attachments/assets/5c924694-6bfb-456f-9c7d-fce4236a59b5" width="600px"></kbd></p>&nbsp;
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/e58dd98f-2d7a-40bb-9204-b37c1e30f5ba" width="600px"></kbd></p>&nbsp;
+
+
+For the sake of this tutorial,
+I won't be using a master password,
+and I won't judge if you don't too.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/84874d7d-f00a-4503-932d-3076fbff36aa" width="600px"></kbd></p>&nbsp;
+
+
+Go ahead and generate a token which should open a page to your browser to log into GitHub.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/801613c3-dbc4-488d-af18-b0b330276318" width="600px"></kbd></p>&nbsp;
+
+
+Once you've logged in,
+you can give SmartGit permissions to have access to your GitHub account.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/e485d313-93a8-4cc9-b270-282c7d1a6f41" width="600px"></kbd></p>&nbsp;
+
+
+With that,
+you can go ahead and continue.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/33c246f5-1a6f-4135-b7d2-9cefa17c7651" width="600px"></kbd></p>&nbsp;
 
 
 To see the power of version control,
 let's make a file where you introduce yourself to your fellow engineers.
+Put this introductory file in the `people` folder that's at the root of the repository.
 
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/28d83e24-144f-4702-b7bf-a26bab8112ae" width="600px"></kbd></p>&nbsp;
+
+
+If you switch back to SmartGit,
+you'll see that it recognizes that you've created a new file.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/d5f1f447-cc46-4447-8747-185644ff545d" width="600px"></kbd></p>&nbsp;
+
+
+We can go ahead and "stage" the work we've done so far.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/c2bed419-0452-4297-af30-c61d364b02b3" width="600px"></kbd></p>&nbsp;
+
+
+If you go back to the file you made and edit it once more,
+SmartGit will also show that change.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/79c20d6c-083c-4b2c-a5b4-1991cbface33" width="600px"></kbd></p>&nbsp;
+
+
+Alright, make sure you have all your work staged.
+Now let's summarize what we've done in the commit message box and press "commit".
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/445d8c88-7d5a-4ad0-8ffa-e793c2582ae7" width="600px"></kbd></p>&nbsp;
+
+
+A "commit" is Git-jargon for a checkpoint;
+you'd make a commit anytime you feel like you have reached a checkpoint in your work so far.
+In fact, you can see the entire history of commits on this RSXVT2026 repository in that upper-middle panel.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/cbb9b5f3-907f-4100-99fb-b4443e28f3fd" width="600px"></kbd></p>&nbsp;
+
+
+Now the thing you have to realize is that your work so far is only local to your machine.
+To actually upload your work online to GitHub,
+we need to "push" your commits.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/f1c56a9c-ad0f-43e8-b1d6-fa0a449732db" width="600px"></kbd></p>&nbsp;
+
+
+However,
+when you try to push your commits,
+you should get the following error;
+note the `"Changes must be made through a pull request."` part.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/70e0f591-fb23-4be9-b151-110409e5f87b" width="600px"></kbd></p>&nbsp;
+
+
+The reason why you get this error is because the `main` branch of the repository has this special rule
+in place that requires everyone to have their commits reviewed before it can actually be merged into the `main` branch.
+If it weren't for this rule,
+then it'd be too easy for people to eventually end up with work that
+conflict each other and trying to upload them to GitHub.
+
+What we should've done instead is not made our commit directly on the `main` branch;
+rather, we should've made our own.
+
+First, let's undo the commit we just made;
+don't worry your work won't be deleted.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/2d9a919b-7a1a-4c34-a455-a09add52c709" width="600px"></kbd></p>&nbsp;
+
+
+We're back to the exact same state we were before we pressed the "commit" button.
+Now we go ahead and create a new branch.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/62e9d1d7-999a-4970-9d37-4c1d8d3a52d0" width="600px"></kbd></p>&nbsp;
+
+
+Yes, we're sure!
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/2c8c6ffa-9f5c-47bb-937e-c65fcf8a2711" width="600px"></kbd></p>&nbsp;
+
+
+Our branch will be splitting off from `main`.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/c2c6e3dd-b2f7-4a5b-9a1f-cdce393e1c68" width="600px"></kbd></p>&nbsp;
+
+
+We then give this branch a unique name.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/15f2169e-d600-419c-a31b-9a2857d33421" width="600px"></kbd></p>&nbsp;
+
+
+We can now recommit.
+Notice how it says it's committing to your new branch instead of `main`.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/933ecb21-175a-484b-b9b6-3ed814aed89a" width="600px"></kbd></p>&nbsp;
+
+
+We're now back to the commit tree of the repository which also shows our new branch splitting off from `main`.
+We can now go ahead and push our commits to GitHub.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/03b3ca20-49f9-4562-9bb8-22863e780c36" width="600px"></kbd></p>&nbsp;
+
+
+Might not look like much happened,
+but the commit tree also reflects that the RSXVT2026 repository on GitHub (which goes by the nomenclature of `origin`)
+is now up-to-date (denoted by the equal sign) with our local branch.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/975e8dfa-73b8-48d2-aabd-9ff5f706a533" width="600px"></kbd></p>&nbsp;
+
+
+Anyways, let's check GitHub and see if that introduction file you made is now uploaded!
 
 
 
