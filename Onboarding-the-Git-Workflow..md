@@ -1,5 +1,28 @@
-First download the [GitHub Desktop GUI client](https://desktop.github.com/download/).
+On this page, we'll go over setting up your Git repository and exposing you to the very basic workflow of using version control.
+This will not be a comprehensive article, but will give you the basic gist of how Git works.
+
+> [!NOTE]
+> If you're already familiar with Git,
+> feel free to skip through most of this;
+> just make sure to create your introduction file.
+
+First of all,
+Git is a command-line program where you work with it in a terminal,
+but since I'm assuming a minimal software background for you,
+we can just use a GUI client like [SmartGit](https://desktop.github.com/download/).
+
+
+---
+---
+---
+
 Go through the installation process and create your GitHub account (if needed) and sign into the GUI with it.
+
+
+
+
+
+
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/b1a3cb16-5187-48d2-9848-e8e9eabe8f2a" width="80%"></kbd></p>
 
