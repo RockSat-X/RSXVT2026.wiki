@@ -4,11 +4,15 @@ This will not be a comprehensive article, but it'll give you the basic gist of h
 > [!NOTE]
 > If you're already familiar with Git,
 > feel free to skip through most of this;
-> just make sure to create your introduction file.
+> just make sure to at least create your introduction file and do a pull-request.
 
 First of all,
-Git is a command-line program where you typically work with it directly within a terminal,
-but since I'm assuming a minimal software background for you,
+Git is a command-line program where you typically work with it directly within a terminal...
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/9e1e6850-67d3-4273-93ce-055328a39431" width="600px"></kbd></p>&nbsp;
+
+
+... but since I'm assuming a minimal software background for you,
 we can instead use one of the many [GUI clients](https://git-scm.com/downloads/guis).
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/e1d3621e-be75-4edd-85c7-190debb1ab30" width="600px"></kbd></p>&nbsp;
@@ -259,4 +263,6 @@ This is done by going back to SmartGit and performing a "pull".
 Now you can see that your branch has been merged into `main`.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/4ad8c4ea-aae7-41ef-b527-56697a0ce493" width="600px"></kbd></p>&nbsp;
+
+---
 
