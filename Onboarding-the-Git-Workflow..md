@@ -1,5 +1,5 @@
 On this page, we'll go over setting up your Git repository and exposing you to the very basic workflow of using version control.
-This will not be a comprehensive article, but will give you the basic gist of how Git works.
+This will not be a comprehensive article, but it'll give you the basic gist of how Git works.
 
 > [!NOTE]
 > If you're already familiar with Git,
@@ -7,9 +7,45 @@ This will not be a comprehensive article, but will give you the basic gist of ho
 > just make sure to create your introduction file.
 
 First of all,
-Git is a command-line program where you work with it in a terminal,
+Git is a command-line program where you typically work with it directly within a terminal,
 but since I'm assuming a minimal software background for you,
-we can just use a GUI client like [SmartGit](https://desktop.github.com/download/).
+we can instead use one of the many [GUI clients](https://git-scm.com/downloads/guis).
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/e1d3621e-be75-4edd-85c7-190debb1ab30" width="600px"></kbd></p>&nbsp;
+
+The best of these options is [SmartGit](https://www.syntevo.com/smartgit/) because it's cross-platform and (more importantly) it's free! 
+So go ahead and install it.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/a304cd3d-be88-46e3-aa01-d67517671600" width="600px"></kbd></p>&nbsp;
+
+For this tutorial, I'll be choosing the Standard style, but if you like to be a power-user, you can play around with different options later.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/4e28b416-975f-4378-9807-0c259b766d45" width="600px"></kbd></p>&nbsp;
+
+
+Select the following options:
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/06e213ac-7bce-4068-bdbe-f375be8d8fb1" width="600px"></kbd></p>&nbsp;
+
+
+Put in your GitHub name and email (if you don't have a GitHub account, [go ahead and make one](https://github.com/signup)).
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/31a19fd2-b81c-4ccf-9ff3-1607d2c0c039" width="600px"></kbd></p>&nbsp;
+
+
+SmartGit technically works on a license,
+but it's free for us since they have a free license for non-commercial use.
+For now, we don't have to worry about it.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/630fce61-7b94-4681-ad09-4e708d05f0d3" width="600px"></kbd></p>&nbsp;
+
+
+Select your privacy preferences if you like that kind of stuff.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/032ef349-b090-4e86-9451-5cac7883eadc" width="600px"></kbd></p>&nbsp;
+
+
+
 
 
 ---
