@@ -45,6 +45,29 @@ Select your privacy preferences if you like that kind of stuff.
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/032ef349-b090-4e86-9451-5cac7883eadc" width="600px"></kbd></p>&nbsp;
 
 
+Next, we clone the RSXVT2026 repository.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/c027dc6c-0643-4918-bfc9-f76239cac06b" width="600px"></kbd></p>&nbsp;
+
+
+Select the following options:
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/7bb5b92a-3e97-4a6c-afcb-5647d85caed1" width="600px"></kbd></p>&nbsp;
+
+
+Install the repository to your desired location.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/99097f1a-b24c-47bb-84b9-b2a1a2825f56" width="600px"></kbd></p>&nbsp;
+
+
+After that, you should be blessed with a layout that look something like this:
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/5c924694-6bfb-456f-9c7d-fce4236a59b5" width="600px"></kbd></p>&nbsp;
+
+
+To see the power of version control,
+let's make a file where you introduce yourself to your fellow engineers.
+
 
 
 
