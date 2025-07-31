@@ -205,21 +205,33 @@ is now up-to-date (denoted by the equal sign) with our local branch.
 
 
 Anyways, let's check GitHub and see if that introduction file you made is now uploaded!
+If you go to the `people` folder on the `main` branch,
+you'll notice your introduction file is not there,
+but if you switch to the branch you've made,
+it is there.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/95fb290b-e467-406c-a240-b0bc13ebdfd5" width="600px"></kbd></p>&nbsp;
 
 
 
-<img width="735" height="529" alt="image" src="https://github.com/user-attachments/assets/95fb290b-e467-406c-a240-b0bc13ebdfd5" />
 
-<img width="739" height="566" alt="image" src="https://github.com/user-attachments/assets/fd0474ab-eac3-42a8-8352-085ccdad2270" />
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/fd0474ab-eac3-42a8-8352-085ccdad2270" width="600px"></kbd></p>&nbsp;
 
-<img width="740" height="700" alt="image" src="https://github.com/user-attachments/assets/a0576142-2bc9-48cf-bc10-c5e49cd4cc6a" />
 
-<img width="630" height="569" alt="image" src="https://github.com/user-attachments/assets/d5f2d2f6-8407-48a9-971a-3bab7924533c" />
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/a0576142-2bc9-48cf-bc10-c5e49cd4cc6a" width="600px"></kbd></p>&nbsp;
 
-<img width="848" height="707" alt="image" src="https://github.com/user-attachments/assets/3fa8d749-1cba-4eca-8abc-f35d03bf54ef" />
 
-<img width="1022" height="674" alt="image" src="https://github.com/user-attachments/assets/29e57f58-40d7-4501-9602-20911f7ecfd3" />
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/d5f2d2f6-8407-48a9-971a-3bab7924533c" width="600px"></kbd></p>&nbsp;
 
-<img width="780" height="308" alt="image" src="https://github.com/user-attachments/assets/2502fc9f-2345-4567-bf0c-0efc435a292c" />
 
-<img width="766" height="311" alt="image" src="https://github.com/user-attachments/assets/4ad8c4ea-aae7-41ef-b527-56697a0ce493" />
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/3fa8d749-1cba-4eca-8abc-f35d03bf54ef" width="600px"></kbd></p>&nbsp;
+
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/29e57f58-40d7-4501-9602-20911f7ecfd3" width="600px"></kbd></p>&nbsp;
+
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/2502fc9f-2345-4567-bf0c-0efc435a292c" width="600px"></kbd></p>&nbsp;
+
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/4ad8c4ea-aae7-41ef-b527-56697a0ce493" width="600px"></kbd></p>&nbsp;
+
