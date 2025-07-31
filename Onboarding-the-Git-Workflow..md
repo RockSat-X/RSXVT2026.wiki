@@ -213,25 +213,50 @@ it is there.
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/95fb290b-e467-406c-a240-b0bc13ebdfd5" width="600px"></kbd></p>&nbsp;
 
 
-
+To merge your branch to `main`,
+go ahead and create a [pull request](https://github.com/RockSat-X/RSXVT2026/pulls).
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/fd0474ab-eac3-42a8-8352-085ccdad2270" width="600px"></kbd></p>&nbsp;
 
 
+You can give your pull request a title and description,
+but the most important thing you need to configure are the reviewers to look over your work;
+typically, this would be your team leads or chief engineers.
+
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/a0576142-2bc9-48cf-bc10-c5e49cd4cc6a" width="600px"></kbd></p>&nbsp;
 
+
+From here,
+a thread will be created where anyone can add comments to the discussion and your reviewers providing feedback.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/d5f2d2f6-8407-48a9-971a-3bab7924533c" width="600px"></kbd></p>&nbsp;
 
 
+Generally,
+the protocol is that one of your reviewers will approve your pull request and allow your work to be merged into `main`,
+but technically,
+this isn't required.
+The whole point of pull requests is to ensure at least some people are kept up-to-date with each other's work,
+but the process of requiring at least one reviewer to approve your pull request can be bypassed if needed.
+Of course, **only do this if you know what you are doing**.
+
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/3fa8d749-1cba-4eca-8abc-f35d03bf54ef" width="600px"></kbd></p>&nbsp;
 
+
+With your pull request approved,
+you can go back to the `people` folder on GitHub and see that it is now both on your branch and the `main` branch too.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/29e57f58-40d7-4501-9602-20911f7ecfd3" width="600px"></kbd></p>&nbsp;
 
 
+Because of this,
+your local copy of the RSXVT2026 repository can be updated.
+This is done by going back to SmartGit and performing a "pull".
+
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/2502fc9f-2345-4567-bf0c-0efc435a292c" width="600px"></kbd></p>&nbsp;
 
+
+Now you can see that your branch has been merged into `main`.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/4ad8c4ea-aae7-41ef-b527-56697a0ce493" width="600px"></kbd></p>&nbsp;
 
