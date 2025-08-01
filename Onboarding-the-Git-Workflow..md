@@ -52,7 +52,7 @@ For now, we don't have to worry about it.
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/68f1287d-b7cf-4312-b3da-0fd544dd9b44" width="600px"></kbd></p>&nbsp;
 
 > [!IMPORTANT]
-> You might also get a pop-up about an expired evaluation,
+> You might also get a pop-up about an expired evaluation
 > either at the end of the setup or a month later.
 >
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/52e9f45b-d11b-4cf4-a224-c0550c0616d5" width="600px"></kbd></p>&nbsp;
@@ -165,8 +165,8 @@ we need to "push" your commits.
 
 However,
 when you try to push your commits,
-you should get the following error;
-note the `"Changes must be made through a pull request."` part.
+you should get the following error.
+Note the `"Changes must be made through a pull request."` part.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/70e0f591-fb23-4be9-b151-110409e5f87b" width="600px"></kbd></p>&nbsp;
 
@@ -178,9 +178,9 @@ then it'd be too easy for people to eventually end up with work that
 conflict each other and trying to upload them to GitHub.
 
 What we should've done instead is not made our commit directly on the `main` branch;
-rather, we should've made our own.
+rather, we should've made our own branch to work on independently.
 
-First, let's undo the commit we just made;
+To do this, let's first undo the commit we just made;
 don't worry, your work won't be deleted.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/2d9a919b-7a1a-4c34-a455-a09add52c709" width="600px"></kbd></p>&nbsp;
@@ -318,7 +318,7 @@ if you make a typo in your commit message or if you forgot to add a file to a co
 you can easily [amend](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History) the last commit
 instead of having to create an entirely new commit.
 
-**_But this only works if the commits haven't been pushed online to GitHub yet_!**
+**_But this only works if the commits haven't been pushed online to GitHub yet!_**
 
 Changing the commit history when the commits have already been pushed to GitHub
 risks breaking other people's local clone of the RSXVT2026 repository.
@@ -354,3 +354,6 @@ etc.
 > This process is pretty technical,
 > so I won't be describing it here,
 > but SmartGit should make the process somewhat pain-free.
+>
+> If you need help with this,
+> feel free to ask me (Phuc Doan) or make a ticket.
