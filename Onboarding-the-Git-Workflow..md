@@ -1,5 +1,6 @@
 On this page, we'll go over setting up your Git repository and exposing you to the very basic workflow of using version control.
-This will not be a comprehensive article, but it'll give you the basic gist of how Git works.
+This will not be a comprehensive article, but it'll give you the basic gist of how Git works, a 30-minute read or so.
+
 
 > [!NOTE]
 > If you're already familiar with Git,
@@ -22,7 +23,7 @@ So go ahead and install it.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/a304cd3d-be88-46e3-aa01-d67517671600" width="600px"></kbd></p>&nbsp;
 
-For this tutorial, I'll be choosing the Standard style, but if you like to be a power-user, you can play around with different options later.
+For this tutorial, I'll be choosing the standard style, but if you like to be a power-user, you can play around with different options later.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/4e28b416-975f-4378-9807-0c259b766d45" width="600px"></kbd></p>&nbsp;
 
@@ -62,7 +63,7 @@ For now, we don't have to worry about it.
 >
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/e01054d0-377c-472f-b02c-d55afb95cb53" width="600px"></kbd></p>&nbsp;
 >
-> It's best to do this before this licensing thing right before your evaluation dries up because it takes up to 3 business days to get the license.
+> It's best to do this well before your evaluation dries up because it takes up to 3 business days to get the license.
 
 
 Select your privacy preferences if you like that kind of stuff.
@@ -70,7 +71,8 @@ Select your privacy preferences if you like that kind of stuff.
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/032ef349-b090-4e86-9451-5cac7883eadc" width="600px"></kbd></p>&nbsp;
 
 
-Next, we clone the RSXVT2026 repository.
+Next, we clone the RSXVT2026 repository using the URL: `https://github.com/RockSat-X/RSXVT2026/`.
+"Cloning" is Git-jargon for downloading an online repository to get a local copy onto your computer to work with.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/c027dc6c-0643-4918-bfc9-f76239cac06b" width="600px"></kbd></p>&nbsp;
 
@@ -149,6 +151,7 @@ Now let's summarize what we've done in the commit message box and press "commit"
 A "commit" is Git-jargon for a checkpoint;
 you'd make a commit anytime you feel like you have reached a checkpoint in your work so far.
 In fact, you can see the entire history of commits on this RSXVT2026 repository in that upper-middle panel.
+It'll show who made the changes, where the changes are, when they did it, and why.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/cbb9b5f3-907f-4100-99fb-b4443e28f3fd" width="600px"></kbd></p>&nbsp;
 
@@ -178,18 +181,18 @@ What we should've done instead is not made our commit directly on the `main` bra
 rather, we should've made our own.
 
 First, let's undo the commit we just made;
-don't worry your work won't be deleted.
+don't worry, your work won't be deleted.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/2d9a919b-7a1a-4c34-a455-a09add52c709" width="600px"></kbd></p>&nbsp;
 
 
-We're back to the exact same state we were before we pressed the "commit" button.
-Now we go ahead and create a new branch.
+Yes, we're sure!
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/62e9d1d7-999a-4970-9d37-4c1d8d3a52d0" width="600px"></kbd></p>&nbsp;
 
 
-Yes, we're sure!
+We're back to the exact same state we were before we pressed the "commit" button.
+Now we go ahead and create a new branch.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/2c8c6ffa-9f5c-47bb-937e-c65fcf8a2711" width="600px"></kbd></p>&nbsp;
 
@@ -262,7 +265,7 @@ Of course, **only do this if you know what you are doing**.
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/3fa8d749-1cba-4eca-8abc-f35d03bf54ef" width="600px"></kbd></p>&nbsp;
 
 
-With your pull request approved,
+With your pull request merged,
 you can go back to the `people` folder on GitHub and see that it is now both on your branch and the `main` branch too.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/29e57f58-40d7-4501-9602-20911f7ecfd3" width="600px"></kbd></p>&nbsp;
@@ -279,5 +282,75 @@ Now you can see that your branch has been merged into `main`.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/4ad8c4ea-aae7-41ef-b527-56697a0ce493" width="600px"></kbd></p>&nbsp;
 
+Now onto some rule of thumbs.
+
 ---
 
+### When should I make a commit?
+
+Commits should be small, focused, and be able to be sufficiently described with a single sentence summary:
+
+   - `"Fixed a typo."`
+   - `"Patched a bug with the serial communication where it wasn't properly initialized."`
+   - `"Routed the PCB."`
+   - `"Starting on first draft of a SolidWorks part."`
+
+A single commit where `"12 new files were made, 23 files changed, and 2 files deleted"` is probably a very bad commit.
+
+Commits are very powerful because if you ever want to "time-travel" to an older version of the repository,
+you can do so by picking a past commit and checking it out,
+but I'll leave this process as an exercise for the reader.
+
+---
+
+### When should I push my commits?
+
+The ideal workflow with Git is that you make several local commits on your computer
+(e.g. fixed some typos, adjusted part dimensions, added some documentation, etc.)
+and when you feel like these commits are rock solid,
+you can push them online to GitHub.
+
+The reason why you shouldn't push every single commit you make immediately
+is because it's a PITA to make any changes to your commits afterwards.
+
+For instance,
+if you make a typo in your commit message or if you forgot to add a file to a commit,
+you can easily [amend](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History) the last commit
+instead of having to create an entirely new commit.
+
+**_But this only works if the commits haven't been pushed online to GitHub yet_!**
+
+Changing the commit history when the commits have already been pushed to GitHub
+risks breaking other people's local clone of the RSXVT2026 repository.
+
+Thus, push your commits when you're confident that they don't need to be amended.
+
+---
+
+### When should I make a pull-request?
+
+Pull-requests are designed to specifically bring people up-to-speed with the work you've done so far,
+but you don't need to do it every time you make a single commit and push it to GitHub,
+nor does the work you're asking to be reviewed need to be entirely complete.
+
+Good examples of pull-requests might be:
+
+- `"Rough draft of SPI driver implementation."`
+- `"Finished first revision of PCB."`
+- `"Checked off some action items."`
+
+And in each of these pull-requests,
+we can catch any oversights,
+ask for clarifications,
+discuss some next steps,
+etc.
+
+> [!CAUTION]
+> It should be noted that the process of merging onto the `main` branch is very consequential.
+> Because you should be working on your own branch,
+> it's entirely possible that when you perform a pull in SmartGit,
+> the `main` branch ends up being updated with new commits from other people.
+> That new work won't be in your branch until you do some special things with SmartGit to merge and resync with `main`.
+> This process is pretty technical,
+> so I won't be describing it here,
+> but SmartGit should make the process somewhat pain-free.
