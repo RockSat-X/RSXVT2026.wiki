@@ -44,10 +44,25 @@ For now, we don't have to worry about it.
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/630fce61-7b94-4681-ad09-4e708d05f0d3" width="600px"></kbd></p>&nbsp;
 
 
-You might also get a pop-up about having to request an evaluation manually;
-just open the link and copy-paste the certificate.
+> [!NOTE]
+> You might also get a pop-up about having to request an evaluation manually;
+> just open the link and copy-paste the certificate.
+>
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/68f1287d-b7cf-4312-b3da-0fd544dd9b44" width="600px"></kbd></p>&nbsp;
 
-<p align="center"><kbd><img src="https://github.com/user-attachments/assets/68f1287d-b7cf-4312-b3da-0fd544dd9b44" width="600px"></kbd></p>&nbsp;
+> [!IMPORTANT]
+> You might also get a pop-up about an expired evaluation,
+> either at the end of the setup or a month later.
+>
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/52e9f45b-d11b-4cf4-a224-c0550c0616d5" width="600px"></kbd></p>&nbsp;
+>
+>
+> In this event, it's time to [register for a non-commerical license](https://www.syntevo.com/register-non-commercial/#academic).
+> I suggest filling out the "educational institution" form.
+>
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/e01054d0-377c-472f-b02c-d55afb95cb53" width="600px"></kbd></p>&nbsp;
+>
+> It's best to do this before this licensing thing right before your evaluation dries up because it takes up to 3 business days to get the license.
 
 
 Select your privacy preferences if you like that kind of stuff.
