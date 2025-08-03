@@ -1,11 +1,15 @@
 On this page, we'll go over setting up your Git repository and exposing you to the very basic workflow of using version control.
 This will not be a comprehensive article, but it'll give you the basic gist of how Git works, a 30-minute read or so.
 
-
 > [!NOTE]
 > If you're already familiar with Git,
 > feel free to skip through most of this;
 > just make sure to at least create your introduction file and do a pull-request.
+
+> [!CRITICAL]
+> Before you do this,
+> make sure you've been added to this repository as a collaborator;
+> if not yet, consult your local team lead.
 
 First of all,
 Git is a command-line program where you typically work with it directly within a terminal...
