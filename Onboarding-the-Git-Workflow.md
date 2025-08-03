@@ -6,7 +6,7 @@ This will not be a comprehensive article, but it'll give you the basic gist of h
 > feel free to skip through most of this;
 > just make sure to at least create your introduction file and do a pull-request.
 
-> [!CRITICAL]
+> [!IMPORTANT]
 > Before you do this,
 > make sure you've been added to this repository as a collaborator;
 > if not yet, consult your local team lead.
