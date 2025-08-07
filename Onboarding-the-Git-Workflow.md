@@ -69,6 +69,14 @@ For now, we don't have to worry about it.
 >
 > It's best to do this well before your evaluation dries up because it takes up to 3 business days to get the license.
 
+> [!CAUTION]
+> When you register SmartGit,
+> the GUI layout will change dramatically,
+> and as far as I can tell,
+> there's no way to revert to the pre-register look.
+> Be aware of this when you notice differences between your SmartGit and screenshots of SmartGit within this document.
+> The exact procedure of how to do certain things like creating branches will also be slightly different,
+> but there shouldn't be anything majorly different that you can't figure out with a little bit of Googling.
 
 Select your privacy preferences if you like that kind of stuff.
 
