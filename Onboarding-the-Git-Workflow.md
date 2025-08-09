@@ -83,10 +83,10 @@ Select your privacy preferences if you like that kind of stuff.
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/032ef349-b090-4e86-9451-5cac7883eadc" width="600px"></kbd></p>&nbsp;
 
 
-Next, we clone the RSXVT2026 repository by looking up `RSXVT2026` through `github.com`.
+Next, we clone the RSXVT2026 repository using the URL `https://github.com/RockSat-X/RSXVT2026`.
 "Cloning" is Git-jargon for downloading an online repository to get a local copy onto your computer to work with.
 
-<p align="center"><kbd><img src="https://github.com/user-attachments/assets/4ae7f833-0745-495a-b436-95111499b624" width="600px"></kbd></p>&nbsp;
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/cc8350d7-93d2-4c79-bdd6-030315367537" width="600px"></kbd></p>&nbsp;
 
 
 Select the following options:
