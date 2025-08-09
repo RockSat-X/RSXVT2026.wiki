@@ -71,9 +71,8 @@ For now, we don't have to worry about it.
 
 > [!CAUTION]
 > When you register SmartGit,
-> the GUI layout will change dramatically,
-> and as far as I can tell,
-> there's no way to revert to the pre-register look.
+> the GUI layout will change dramatically.
+> This is because [the free trial of SmartGit is what the commercial version looks like](https://stackoverflow.com/questions/76925908/startup-window-smartgit-wont-let-me-select-to-standard-workflow-oriented). 
 > Be aware of this when you notice differences between your SmartGit and screenshots of SmartGit within this document.
 > The exact procedure of how to do certain things like creating branches will also be slightly different,
 > but there shouldn't be anything majorly different that you can't figure out with a little bit of Googling.
