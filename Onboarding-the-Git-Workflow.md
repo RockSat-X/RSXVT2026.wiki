@@ -368,3 +368,8 @@ etc.
 >
 > If you need help with this,
 > feel free to ask me (Phuc Doan) or make a ticket.
+
+---
+
+If you're on the electrical team,
+please now go onto ["Onboarding the Development Environment"](https://github.com/RockSat-X/RSXVT2026/wiki/Onboarding-the-Development-Environment).
