@@ -34,5 +34,14 @@ Download [Visual Studio Code](https://code.visualstudio.com/Download).
 
 # The Sigma Chad Route.
 
-(TODO)
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/91857c9e-800c-4c86-a0b2-ea6ca7698585" width="600px"></kbd></p>
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/3e149e36-adf8-4982-b247-d2a67a25e6ca" width="600px"></kbd></p>
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/90333a7f-a391-4701-9ed1-6abb2f64cb68" width="600px"></kbd></p>
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/d67c0b8f-f9c7-48c1-81b2-d4eda7163310" width="600px"></kbd></p>
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/1f4e0f49-f763-4e54-82ec-9e16847ab7ce" width="600px"></kbd></p>
+
 
