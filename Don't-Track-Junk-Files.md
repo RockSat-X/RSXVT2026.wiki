@@ -1,9 +1,9 @@
 When you add files for Git to track,
-it will mean that other people will have access to those files when you push your work to GitHub,
+it'll mean that other people will have access to those files when you push your work to GitHub,
 
 _**BUT NOT ALL FILES SHOULD BE TREATED EQUAL**_.
 
-This means you _SHOULD NOT BE PUSHING FILES OF THE FOLLOWING_:
+This means you _SHOULD NOT BE TRACKING FILES OF THE FOLLOWING_:
   - ❌ Backup files.
   - ❌ Cache files.
   - ❌ Auto-generated temporary files.
@@ -19,13 +19,13 @@ Some examples of things that might be _OK_ to track through version control:
 - ✅ 3D models like STEP, STL, etc.
 
 Remember,
-Kind engineers are the most productive engineers.
-Take some time to look at the files you are going to be pushing to GitHub.
+kind engineers are the most productive engineers;
+take some time to review the files you are going to be pushing to GitHub.
 
 > [!TIP]
 > Let's say you opened SolidWorks and started to make a thingmajig.
 > After you feel like you have reached a good checkpoint,
-> you decide to save your progress so far with the GitHub Desktop GUI.
+> you decide to save your progress so far with SmartGit.
 > The GUI lists all the files that it sees that aren't currently being tracked;
 > things like `my_new_part.sldprt`, `my_new_thing.sldasm`, `.workspace_settings`.
 >
@@ -55,5 +55,5 @@ Take some time to look at the files you are going to be pushing to GitHub.
 > the file can always be added later on.
 >
 > Remember,
-> the point of this etiquette is so that we can be kind to each other and not clutter the project repository,
-> very much like you wouldn't want to clutter up a guest's house.
+> the point of this etiquette is so that we can be kind to each other and not clutter the project repository
+> with useless junk.
