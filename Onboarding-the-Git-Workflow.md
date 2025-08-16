@@ -85,9 +85,7 @@ Put in your GitHub name and email (if you don't have a GitHub account, [go ahead
 
 
 
-SmartGit technically works on a license,
-but it's free for us since they have a license for non-commercial use.
-For now, we don't have to worry about it.
+For now, we don't have to worry about registering for a license.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/5f96a2ea-cc5f-4872-935f-2c5d2ff96cce" width="600px"></kbd></p>&nbsp;
 
