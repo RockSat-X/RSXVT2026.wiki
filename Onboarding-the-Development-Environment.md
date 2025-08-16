@@ -18,4 +18,4 @@ leave the prompt box empty and press enter.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/a8004b8b-c273-4e74-9a94-ae4376ce3c27" width="600px"></kbd></p>&nbsp;
 
-
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/f10abfca-2e9e-4cf2-99f8-977cd30ce656" width="600px"></kbd></p>&nbsp;
