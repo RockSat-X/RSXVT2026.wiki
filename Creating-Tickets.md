@@ -1,5 +1,5 @@
 If you have questions about the project or things you'd like to see improved upon,
-it's best to create a [ticket](https://github.com/RockSat-X/RSXVT2026/issues) on GitHub.
+you can create a [ticket](https://github.com/RockSat-X/RSXVT2026/issues) on GitHub.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/7903e11f-ec8d-401f-a5c6-61cad62713d9" width="600px"></kbd></p>&nbsp;
 
@@ -28,10 +28,11 @@ on the issue page of the base repository.
 That's pretty much the gist of using issues on GitHub.
 
 > [!TIP]
-> Discord is best reserved for virtual meetings or miscellaneous conversations.
-> If you want the quickest response time,
-> use Discord,
-> but for the sake of bookkeeping,
-> create a ticket on GitHub whenever possible.
-> Over time,
-> the issue tab will serve as a great reference to look back upon for your fellow engineers.
+> Discord is also a fine place to ask questions,
+> especially if you want a response as soon as possible.
+> Prefer to making an issue ticket on GitHub if you think the topic of the ticket
+> should be well-documented and reviewed carefully.
+>
+> For example,
+> you can ask questions about Git/SmartGit on the Discord forums,
+> while you might create a ticket on GitHub about a particular bug you notice in the flight-computer code.
