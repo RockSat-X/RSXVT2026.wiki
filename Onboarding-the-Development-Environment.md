@@ -14,7 +14,7 @@ so go ahead and open the repository folder in VSC.
 Once you've opened the repository folder,
 go ahead and press `<CTRL-SHIFT-B>` to run build system.
 When you do so,
-you might get an error like this:
+you might get an error about how **"Python was not found"**.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/ac4cd30e-7c43-4aa2-8d59-7c88f9d6e092" width="600px"></kbd></p>&nbsp;
 
@@ -23,8 +23,8 @@ So go get [Python](https://www.python.org/downloads/)! Version 3.12 or higher sh
 > [!CAUTION]
 > I highly suggest getting Python through their official website and *not through Windows Store*.
 > For some reason, if you download Python through Windows Store,
-> you can't uninstall it,
-> which can lead to dependency headaches.
+> you might not be able to uninstall it just as easily;
+> this can lead to your future-self dealing with dependency headaches.
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/f89beb55-e5ad-4954-88ef-2ebf35b0debc" width="600px"></kbd></p>&nbsp;
 
 
@@ -34,49 +34,50 @@ So go get [Python](https://www.python.org/downloads/)! Version 3.12 or higher sh
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/919247a0-d052-4a81-8e61-b2cb4af68e2f" width="600px"></kbd></p>&nbsp;
 
 
-Now go ahead and restart Visual Studio Code.
+Now go ahead and **restart Visual Studio Code**.
 When you rerun the build system with `<CTRL-SHIFT-B>`,
-you might get a different error now:
+you might get a different error now about how there's some missing programs.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/dbd1315e-d6bd-4a32-b03f-095c8582114c" width="600px"></kbd></p>&nbsp;
 
 
-Now it's the time to download the STM32 toolchain.
-It's actually just a simple program we can download called [STM32CubeCLT](https://www.st.com/en/development-tools/stm32cubeclt.html)
-(but unfortunately it's behind a login-wall, so get ready to waste 10 minutes setting that up).
-Version 1.19.0 or higher should be sufficient.
+Now it's time to download the STM32 toolchain.
+It's actually just a simple program we can download called [STM32CubeCLT](https://www.st.com/en/development-tools/stm32cubeclt.html),
+but unfortunately it's behind a login-wall, so get ready to waste 10 minutes setting that up.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/2bcaa930-e955-4725-a49d-0a04f8a1a912" width="600px"></kbd></p>&nbsp;
 
 
 
-If you go ahead and restart Visual Studio Code once more,
-rerunning the build system with `<CTRL-SHIFT-B>` should be successful!
+If you go ahead and **restart Visual Studio Code** once more,
+rerunning the build system with `<CTRL-SHIFT-B>` should finally be successful!
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/325ddd2f-6bf8-4269-977c-e9e8bd72dd9a" width="600px"></kbd></p>&nbsp;
 
 
 
 Now,
-if you're someone who has a NUCLEO-H533RE board on hand,
+if you're someone who has a Nucleo-H533RE or Nucleo-H7S3L8 board on hand,
 it's time to begin flashing and debugging!
 But _**before you plug in your board**_,
 let's go over some common issues you might come across.
 First,
-go to the "Run and Debug" pane and select the following option:
+go to the **"Run and Debug"** pane
+and select `"ST-LINK: Build and flash firmware and stop at main."`
+from the drop-down.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/f10abfca-2e9e-4cf2-99f8-977cd30ce656" width="600px"></kbd></p>&nbsp;
 
 
-If you go ahead and run this launch with the green arrow button (or by pressing `F5`),
+If you go ahead and run it using the green arrow button or by pressing `<F5>`,
 you might get the following error:
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/95e24883-0a41-4ea2-849b-6b393b462a60" width="600px"></kbd></p>&nbsp;
 
 
 It is a little bit cryptic,
-but this is because the debugger is trying to load the firmware so it knows what it is debugging,
-but the issue is... which *firmware*?
+but this is because the debugger is trying to load the firmware so it knows what to show you,
+but the issue is... *which firmware should it be loading?*
 
 As we progress with our project,
 we're going to have many different targets to write firmware for.
@@ -90,18 +91,17 @@ is by going to the `.vscode/settings.json` file
 and filling out the `TARGET` field
 with the name of the target.
 For our tutorial,
-this will be `"SandboxNucleoH533RE"`.
+this will be `"SandboxNucleoH533RE"` or `"SandboxNucleoH7S3L8"` depending on what board you have.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/b1de5189-1dd9-48e1-8ef9-aa1813c56ab3" width="600px"></kbd></p>&nbsp;
 
 
 
-Your Nucleo-H533RE board,
-if you have it,
-should still be unplugged from your machine.
-Let's see what happens if we still try to flash and debug the microcontroller anyways.
-Go back to the "Run and Debug" pane and press the green arrow button again or relaunch using `(F5)`.
-Note that Visual Studio Code will stall for a while (like five seconds or so) before you get the following error message:
+**Your Nucleo board should still be unplugged from your machine**,
+but let's see what happens if we still try to flash and debug the microcontroller anyways.
+Go back to the **"Run and Debug"** pane and press the green arrow button again or just press `<F5>`.
+Note that Visual Studio Code will stall for a while (like five seconds or so)
+before you get an error message about a connection timeout.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/3b79578e-ef1b-40a8-8a27-3f4d866039d9" width="600px"></kbd></p>&nbsp;
 
@@ -114,16 +114,19 @@ You might have the error where `pyserial` isn't installed.
 
 
 To install it,
-click on the existing `powershell` terminal and do a `pip install pyserial`.
+click on the existing `powershell` terminal
+(or click the plus icon to create one)
+and do a `pip install pyserial`.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/f16e8764-ac8f-459a-9ed6-cce365dbe02b" width="600px"></kbd></p>&nbsp;
 
 
 
 Alright,
-let's go ahead and try relaunching again,
+let's go ahead and try relaunching again
 but _**still have the Nucleo-H533RE disconnected**_.
-You'll get a similar error message like last time after Visual Studio Code stops stalling after five seconds,
+You'll get a similar error message like last time
+(after Visual Studio Code stops stalling after five seconds)
 and if you move to the `TERMINAL` pane again,
 you'll notice it complains about how there's no ST-Links found (as expected!).
 
@@ -132,10 +135,10 @@ you'll notice it complains about how there's no ST-Links found (as expected!).
 
 Let's go back to that `powershell` terminal again
 and run `python ./cli.py stlinks`.
-It should report that there's no ST-Links once more.
-Now it's the time to plug in your NUCLEO-H533RE!
-If you rerun the command again,
-you should see your NUCLEO board pop up!
+It should report that there's still no ST-Links,
+but if you plug in your Nucleo board
+and rerun the command,
+you should see your board pop up!
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/740a420d-327c-4882-ba33-420c7192ff5e" width="600px"></kbd></p>&nbsp;
 
@@ -170,7 +173,7 @@ You can go ahead and just let the microcontroller run from here on out.
 
 
 When you want to stop the debugging session in Visual Studio Code,
-just terminate; the MCU will keep chugging on.
+just disconnect from the ST-Link; the MCU will keep chugging on.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/d853aa08-b9ed-4dad-92ef-4a1cbe6a68a3" width="600px"></kbd></p>&nbsp;
 
@@ -189,6 +192,69 @@ With `python ./cli.py talk`,
 you can see data sent from the MCU.
 You can also go ahead and type to send characters for the MCU to receive.
 
-<p align="center"><kbd><img src="https://github.com/user-attachments/assets/548bfff6-da4e-4330-bbd2-643654b701e7" width="600px"></kbd></p>&nbsp;
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/1d6d5de3-11b1-44e2-9793-e9392ab8934f" width="600px"></kbd></p>&nbsp;
 
 You are now able to build, flash, and debug an STM32 microcontroller!
+
+> [!IMPORTANT]
+> I (Phuc Doan) do not use Visual Studio Code.
+>
+> So if you see weird squiggles or VSC saying `XYZ` is undefined or something,
+> I wouldn't know how to fix it.
+>
+> I have only done the bare-minimum to make sure
+> that you can at least build, flash, and debug the code.
+>
+> Nonetheless, if you do know how to improve the Visual Studio Code experience,
+> feel free to make some pull-requests!
+
+> [!NOTE]
+> In fact, Visual Studio Code isn't really doing anything particularly special
+> besides having pretty makeup.
+> Most of the magic is coming from the Python script `cli.py` that's at the root of the repository.
+> This Python script is what defines the build system and it's how Visual Studio Code
+> can even flash and debug your firmware. 
+>
+> Since you really don't need VSC,
+> you can do something similar to me where
+> I use Vim (although I don't suggest it) to edit the source code
+> and to invoke the Python script whenever I need to build
+> the project.
+>
+> That's it. No magic there.
+>
+> For debugging though, the situation is a little bit weirder.
+>
+> Visual Studio Code uses the GDB debugger under the hood,
+> but you can just work with GDB directly in the terminal,
+> which is what I do.
+> The debugging experience can be made better with TUI mode,
+> but STM32 toolchain's binary of GDB does not come with TUI on Windows.
+>
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/ed0a420c-2365-4cf3-b051-543165d36320" width="600px"></kbd></p>&nbsp;
+>
+> If you're on Linux, however, then the provided GDB does come with TUI,
+> but it depends on `ncurses5`,
+> which if you're on something like a recent version of Ubuntu,
+> will not be available.
+> In fact, this is probably why GDB doesn't come with TUI mode on Windows,
+> because they just didn't want to deal this `ncurses5` dependency.
+>
+> If you're on a Debian-based Linux distribution (perhaps through Windows' WSL2),
+> you might be able to fix this `ncurses5` dependency issue
+> with this [Stack Overflow solution](https://askubuntu.com/questions/1537702/unable-to-install-libncurses5-in-ubuntu-server-24-04).
+>
+> ```bash
+> sudo apt update
+> cd ~/Downloads
+> wget http://security.ubuntu.com/ubuntu/pool/universe/n/ncurses/libtinfo5_6.3-2ubuntu0.1_amd64.deb http://security.ubuntu.com/ubuntu/pool/universe/n/ncurses/libncurses5_6.3-2ubuntu0.1_amd64.deb 
+> sudo apt install ./libtinfo5_6.3-2ubuntu0.1_amd64.deb ./libncurses5_6.3-2ubuntu0.1_amd64.deb
+> ```
+
+> [!TIP]
+> If you're on Windows and don't like to write out `python`
+> every time to invoke the `cli.py` script,
+> you can add `;.PY` to the `PATHEXT` system environment variable.
+>
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/a1a1d15f-6c61-4330-97c6-bea2274a05d9" width="600px"></kbd></p>
+
