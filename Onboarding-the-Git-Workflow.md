@@ -470,7 +470,7 @@ etc.
 
 Now for some important considerations.
 
-> [!CAUTION]
+> [!WARNING]
 > It should be noted that the process of merging onto the `main` branch is very consequential.
 > Because you should be working on your own branch,
 > it's entirely possible that when you perform a pull in SmartGit,
