@@ -466,6 +466,8 @@ ask for clarifications,
 discuss some next steps,
 etc.
 
+---
+
 > [!CAUTION]
 > It should be noted that the process of merging onto the `main` branch is very consequential.
 > Because you should be working on your own branch,
@@ -477,7 +479,7 @@ etc.
 > but SmartGit should make the process somewhat pain-free.
 >
 > If you need help with this,
-> feel free to ask me (Phuc Doan) or make a ticket.
+> feel free to to make a ticket or ask on the Discord forums.
 
 > [!WARNING]
 > When you add files for Git to track,
@@ -500,19 +502,27 @@ etc.
 > - ✅ CAD parts, assemblies, materials, and such.
 > - ✅ 3D models like STEP, STL, etc.
 >
+> If we get too careless,
+> we'll end up with last year's Google Drive.
+>
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/3ad12526-1048-4682-a9b5-d23075bbcf86" width="600px"></kbd></p>&nbsp;
+>
 > Remember,
 > kind engineers are the most productive engineers;
 > take some time to review the files you are going to be pushing to GitHub.
+
 
 > [!WARNING]
 > When you track a file with Git,
 > be wary of its file size.
 >
-> This doesn't really matter for certain things like source code,
-> where even if there were a hundred thousand lines of code in this whole project,
-> this would only roughly amount to `100,000 * 100 bytes = 10 megabytes` of space, assuming 100 bytes per line.
+> The folder containing the code for the main flight computer last year was a third of a gigabyte.
 >
-> However, for things like 3D models,
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/928f0ae2-98e3-4161-8e3d-bd44ab2ad5c5" width="600px"></kbd></p>&nbsp;
+>
+> This could've been massively trimmed down if build artifacts weren't tracked by Git.
+>
+> For things like 3D models,
 > especially uncompressed formats like STEP and STL,
 > a complicated model might be on the order of 50 megabytes or larger.
 > If this is the case,
