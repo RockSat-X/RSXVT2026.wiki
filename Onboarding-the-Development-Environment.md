@@ -197,7 +197,7 @@ You can also go ahead and type to send characters for the MCU to receive.
 You are now able to build, flash, and debug an STM32 microcontroller!
 
 Your next step from here is to explore the codebase.
-In particular, read the comments in `<./electrical/SandboxNucleoBoard.c>`.
+In particular, read the comments in `SandboxNucleoBoard.c`.
 
 > [!IMPORTANT]
 > I (Phuc Doan) do not use Visual Studio Code.
