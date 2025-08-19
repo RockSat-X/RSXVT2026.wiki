@@ -480,6 +480,31 @@ etc.
 > feel free to ask me (Phuc Doan) or make a ticket.
 
 > [!WARNING]
+> When you add files for Git to track,
+> it'll mean that other people will have access to those files when you push your work to GitHub,
+>
+> _**BUT NOT ALL FILES SHOULD BE TREATED EQUAL**_.
+>
+> This means you _SHOULD NOT BE TRACKING FILES OF THE FOLLOWING_:
+>   - ❌ Backup files.
+>   - ❌ Cache files.
+>   - ❌ Auto-generated temporary files.
+>   - ❌ Build artifacts.
+>   - ❌ Debug info.
+>   - ❌ Personal settings/configurations.
+>   - ❌ Any binary data that you do not understand.
+>
+> Some examples of things that might be _OK_ to track through version control:
+>
+> - ✅ Source code.
+> - ✅ CAD parts, assemblies, materials, and such.
+> - ✅ 3D models like STEP, STL, etc.
+>
+> Remember,
+> kind engineers are the most productive engineers;
+> take some time to review the files you are going to be pushing to GitHub.
+
+> [!WARNING]
 > When you track a file with Git,
 > be wary of its file size.
 >
