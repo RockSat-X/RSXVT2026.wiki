@@ -228,19 +228,24 @@ You are now able to build, flash, and debug an STM32 microcontroller!
 > Visual Studio Code uses the GDB debugger under the hood,
 > but you can just work with GDB directly in the terminal,
 > which is what I do.
-> The debugging experience can be made better with TUI mode,
-> but STM32 toolchain's binary of GDB does not come with TUI on Windows.
+> The debugging experience can be made better with TUI mode
+> where it gets you closer to having something like a click-and-point GUI.
 >
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/ed0a420c-2365-4cf3-b051-543165d36320" width="600px"></kbd></p>&nbsp;
+>
+> But guess what?
+>
+> STM32 toolchain's binary of GDB does not come with TUI on Windows.
 >
 > If you're on Linux, however, then the provided GDB does come with TUI,
 > but it depends on `ncurses5`,
 > which if you're on something like a recent version of Ubuntu,
 > will not be available.
-> In fact, this is probably why GDB doesn't come with TUI mode on Windows,
+> In fact, the reason why GDB doesn't come with TUI mode on Windows is probably
 > because they just didn't want to deal this `ncurses5` dependency.
 >
-> If you're on a Debian-based Linux distribution (perhaps through Windows' WSL2),
+> Nontheless, if you're stubborn like me
+> and on a Debian-based Linux distribution (perhaps through Windows' WSL2),
 > you might be able to fix this `ncurses5` dependency issue
 > with this [Stack Overflow solution](https://askubuntu.com/questions/1537702/unable-to-install-libncurses5-in-ubuntu-server-24-04).
 >
