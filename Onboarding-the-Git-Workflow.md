@@ -531,7 +531,7 @@ Now for some important considerations.
 > see if there's a way to trim down the fat
 > (e.g. reducing the complexity of the STEP model by opening your favorite CAD program and hide components and then re-export).
 >
-> Why?
+> Why do this?
 > Because you should be kind to the other people here.
 > When you upload chunky files,
 > this means when they perform a fetch on the repository,
