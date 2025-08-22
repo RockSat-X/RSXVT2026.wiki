@@ -11,6 +11,34 @@ This will not be a comprehensive article, but it'll give you the basic gist of h
 > feel free to skip through most of this;
 > just make sure to at least create your introduction file and do a pull-request.
 
+> [!TIP]
+> It's likely you'll have some questions about Git/SmartGit/GitHub,
+> so let's set some terminologies straight so it'll be clear what it is that you're asking.
+>
+> - _**Repository**_: This is what Git calls a "project".
+>
+> - _**Git**_: The actual version control software we are using.
+> It's mostly under-the-hood though,
+> so you'll likely never see this program explicitly in action
+> unless you work in a shell or SmartGit shows you an error message from Git.
+>
+> - _**SmartGit**_: A GUI wrapper around Git to make Git more user-friendly to use.
+>
+> - _**GitHub**_: The website that hosts our repository online.
+> Think repositories is to videos as GitHub is to YouTube.
+>
+> - _**Commit**_: A "unit of work" that was done to the repository.
+> All commits you make are local to your machine until you push them.
+>
+> - _**Push**_: Upload all your local commits to GitHub.
+> This makes the RSXVT2026 repository on GitHub be up-to-date with your local copy of the RSXVT2026 repository.
+>
+> - _**Pull**_: Download all the new commits from GitHub.
+> This makes your local copy of the RSXVT2026 repository be up-to-date with the RSXVT2026 repository hosted on GitHub.
+>
+> We'll go over these terms more later on.
+
+
 First of all,
 Git is a command-line program where you typically work with it directly in a terminal...
 
@@ -237,6 +265,10 @@ In fact, you can see the entire history of commits on this RSXVT2026 repository 
 It'll show who made the changes, where the changes are, when they did it, and why.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/1047013e-52e5-4dd6-a61f-302c19551a0a" width="600px"></kbd></p>&nbsp;
+
+
+
+
 
 
 
