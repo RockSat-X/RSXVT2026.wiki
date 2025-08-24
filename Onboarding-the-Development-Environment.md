@@ -5,6 +5,14 @@ First, download [Visual Studio Code](https://code.visualstudio.com/Download).
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/4425dcbb-abbf-4409-ab7e-ceeb09d45e1d" width="600px"></kbd></p>&nbsp;
 
+> [!CAUTION]
+> Make sure to not confuse _**Visual Studio Code**_ with _**Visual Studio**_.
+> The latter is purple and bloated.
+> There's no need for it.
+>
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/d4d73f1b-3c7c-4619-8521-47f0fd33bc7c" width="600px"></kbd></p>&nbsp;
+
+
 
 You should be done with ["Onboarding the Git Workflow"](https://github.com/RockSat-X/RSXVT2026/wiki/Onboarding-the-Git-Workflow) by now,
 so go ahead and open the repository folder in VSC.
