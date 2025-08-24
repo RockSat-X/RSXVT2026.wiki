@@ -26,6 +26,13 @@ you might get an error about how **"Python was not found"**.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/ac4cd30e-7c43-4aa2-8d59-7c88f9d6e092" width="600px"></kbd></p>&nbsp;
 
+> [!IMPORTANT]
+> If you get any other error,
+> this might be due to your installed Python being out-of-date.
+> Check which version you're using by opening a shell and running `python.exe --version`.
+>
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/cdb2d352-e1b2-4045-80d4-a35cca6410d2" width="600px"></kbd></p>&nbsp;
+
 So go get [Python](https://www.python.org/downloads/)! Version 3.12 or higher should be sufficient.
 
 > [!CAUTION]
