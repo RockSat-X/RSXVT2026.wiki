@@ -279,6 +279,17 @@ we need to "push" your commits.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/2322a610-c35d-4140-92b6-6b9c421efd76" width="600px"></kbd></p>&nbsp;
 
+> [!CAUTION]
+> If you get the error message that look something like this:
+> ```
+> remote: Permission to RockSat-X/RSXVT2026.git denied to {YOUR_NAME}.
+> fatal: unable to access 'https://github.com/RockSat-X/RSXVT2026.git/': The requested URL returned error: 403
+> SmartGit failed to access the GitHub repository with auto-generated credentials.
+> Please check your GitHub Hosting Provider configuration in the Preferences and re-generate the token, if necessary. 
+> ```
+> This means you are not a collaborator of the RSXVT2026 repository yet.
+> Contact your local team lead to have you invited
+> and make sure to go into your GitHub account's email to accept the invitation.
 
 
 
