@@ -33,21 +33,9 @@ you might get an error about how **"Python was not found"**.
 >
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/918e3f99-b63a-437a-9b11-0c875328ba4f" width="600px"></kbd></p>&nbsp;
 
-So go get [Python](https://www.python.org/downloads/)! Version 3.12 or higher should be sufficient.
+So go get Python version 3.12 or higher.
 
-> [!CAUTION]
-> I highly suggest getting Python through their official website and *not through Windows Store*.
-> For some reason, if you download Python through Windows Store,
-> you might not be able to uninstall it just as easily;
-> this can lead to your future-self dealing with dependency headaches.
-> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/f89beb55-e5ad-4954-88ef-2ebf35b0debc" width="600px"></kbd></p>&nbsp;
-
-
-
-> [!IMPORTANT]
-> Make sure to tick `Add python.exe to your PATH`.
-> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/919247a0-d052-4a81-8e61-b2cb4af68e2f" width="600px"></kbd></p>&nbsp;
-
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/dfc165cb-d9b9-43e6-8f35-06d80d50b4ae" width="600px"></kbd></p>&nbsp;
 
 Now go ahead and **restart Visual Studio Code**.
 When you rerun the build system with `<CTRL-SHIFT-B>`,
@@ -86,6 +74,22 @@ from the drop-down.
 
 If you go ahead and run it using the green arrow button or by pressing `<F5>`,
 you might get the following error:
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/bd5aefa4-5874-4ae5-a994-41cae23e6c94" width="600px"></kbd></p>&nbsp;
+
+Go ahead and install the Cortex-Debug extension.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/307050f8-719c-4c9d-8b56-36ffe5890d3c" width="600px"></kbd></p>&nbsp;
+
+Make sure to kill the terminal that might be still running and trying to debug with ST-Link
+because Visual Studio Code is very sloppy with how it handles background tasks.
+If uncertain, just restart VSC.
+
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/9d0067d8-c3a8-4ed1-9e96-c46b45900114" width="600px"></kbd></p>&nbsp;
+
+With the Cortex-Debug extension installed,
+this should be the next expected error:
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/95e24883-0a41-4ea2-849b-6b393b462a60" width="600px"></kbd></p>&nbsp;
 
@@ -168,6 +172,15 @@ congratulations!
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/b80979f7-b636-4d33-857a-6b31aee59f94" width="600px"></kbd></p>&nbsp;
 
+> [!IMPORTANT]
+> If you're unlucky,
+> the debugger will fail to flash the microcontroller.
+>
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/fa066c93-6b78-4368-9eee-adb2e1ed1865" width="600px"></kbd></p>&nbsp;
+>
+> Unfortunately,
+> _**this is normal**_;
+> just restart the debugging session and hopefully the flashing operation is successful next time.
 
 
 Now let's step into the `SYSTEM_init` procedure.
