@@ -583,5 +583,8 @@ Now for some important considerations.
 
 ---
 
+> [!TIP]
+> To see (and avoid) mistakes that a lot of beginners new to Git make, check out [this pull-request thread](https://github.com/RockSat-X/RSXVT2026/pull/66).
+
 If you're on the electrical team,
 please now go onto ["Onboarding the Development Environment"](https://github.com/RockSat-X/RSXVT2026/wiki/Onboarding-the-Development-Environment).
