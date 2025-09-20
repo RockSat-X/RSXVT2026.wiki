@@ -185,16 +185,16 @@ congratulations!
 
 Now let's step into the `SYSTEM_init` procedure.
 
+> [!IMPORTANT]
+> What I'm saying here and showing in screenshots is actually slightly outdated.
+> If you're using the latest version of the RSXVT2026 repository, the function is now called `STPY_init`
+> instead of `SYSTEM_init`. This doesn't change anything for you, however, so don't worry about it.
+
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/b2760b8b-3315-4ca9-bb16-b070990433d6" width="600px"></kbd></p>&nbsp;
 
 
 The procedure `SYSTEM_init` is where the microcontroller gets most of initialization routine done.
 Feel free to step over each statement and take in the debugging experience.
-
-> [!IMPORTANT]
-> What I'm saying here and showing in the screenshot is actually slightly outdated.
-> If you're using the latest version of the RSXVT2026 repository, the function is now called `STPY_init`
-> instead of `SYSTEM_init`. This doesn't change anything for you, however, so don't worry about it.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/7191e2c8-5124-4b5f-9dad-ef46caf20fea" width="600px"></kbd></p>&nbsp;
 
