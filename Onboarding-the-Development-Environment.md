@@ -186,7 +186,7 @@ congratulations!
 Now let's step into the `SYSTEM_init` procedure.
 
 > [!IMPORTANT]
-> What I'm saying here and showing in screenshots is actually slightly outdated.
+> The things I'm saying here and showing in the screenshots are slightly outdated.
 > If you're using the latest version of the RSXVT2026 repository, the function is now called `STPY_init`
 > instead of `SYSTEM_init`. This doesn't change anything for you, however, so don't worry about it.
 
