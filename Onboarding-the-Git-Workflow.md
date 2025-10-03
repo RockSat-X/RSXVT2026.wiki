@@ -509,6 +509,8 @@ ask for clarifications,
 discuss some next steps,
 etc.
 
+I recommend you do a pull-request as often as you can so that your branch does not fall behind `main` too far.
+
 ---
 
 Now for some important considerations.
