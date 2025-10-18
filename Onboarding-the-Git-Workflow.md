@@ -424,7 +424,7 @@ a thread will be created where anyone can add comments to the discussion and you
 >
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/3aaff6bb-8faa-4ebd-91ee-bbd6f357e04b" width="600px"></kbd></p>&nbsp;
 >
-> If you want, you can press the big red button just for this tutorial; otherwise, I'll swing by and approve it myself.
+> For this tutorial, add me (Phuc Doan) as a reviewer and I'll quickly swing by and approve your PR myself.
 
 
 
