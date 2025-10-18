@@ -175,6 +175,9 @@ Install the repository to your desired location.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/c11135f5-f3b1-47c7-a6dc-f769c2d3cf4a" width="600px"></kbd></p>&nbsp;
 
+> [!IMPORTANT]
+> If you don't set the location,
+> remember that the default path (on Windows) that SmartGit will download the Git repository to is `C:\Users\<YOUR_NAME>\Git-projects\RSXVT2026`!
 
 
 
@@ -420,6 +423,8 @@ a thread will be created where anyone can add comments to the discussion and you
 > Of course, **only do this if you know what you are doing**.
 >
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/3aaff6bb-8faa-4ebd-91ee-bbd6f357e04b" width="600px"></kbd></p>&nbsp;
+>
+> If you want, you can press the big red button just for this tutorial; otherwise, I'll swing by and approve it myself.
 
 
 
