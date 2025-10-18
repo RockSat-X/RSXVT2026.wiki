@@ -4,4 +4,6 @@ PCB not found in the list above?
 
 Try searching through the list of GitHub Wiki pages.
 
-If you still can't find it, then it hasn't been written yet (in this case, annoy Phuc about it).
+If you still can't find it, then it hasn't been written yet.
+
+If this is the case, annoy Phuc about it.
