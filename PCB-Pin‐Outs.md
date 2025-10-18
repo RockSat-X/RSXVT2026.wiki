@@ -1,5 +1,7 @@
-## Please go to the list of pages for the PCB's documentation!
+- [`MFC-R1`](https://github.com/RockSat-X/RSXVT2026/wiki/PCB-:-MFC%E2%80%90R1)
 
-Quick links:
+PCB not found in the list above?
 
-[`MFC-R1`](https://github.com/RockSat-X/RSXVT2026/wiki/PCB-:-MFC%E2%80%90R1)
+Try searching through the list of GitHub Wiki pages.
+
+If you still can't find it, then it hasn't been written yet (in this case, annoy Phuc about it).
