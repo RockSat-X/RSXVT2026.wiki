@@ -1,4 +1,4 @@
-## Please see side bar for pages to the PCB's documentation!
+## Please go to the list of pages for the PCB's documentation!
 
 Quick links:
 
