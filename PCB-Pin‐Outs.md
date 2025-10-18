@@ -1,2 +1,5 @@
-When a PCB revision is made, this page will document the pin-outs on the board.
-There'll also be a tag on the commit history so we can refer to the KiCad files for that specific PCB revision.
+## Please see side bar for pages to the PCB's documentation!
+
+Quick links:
+
+[`MFC-R1`](https://github.com/RockSat-X/RSXVT2026/wiki/PCB-:-MFC%E2%80%90R1)
