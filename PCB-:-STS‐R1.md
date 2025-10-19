@@ -20,7 +20,7 @@ but this shield makes it so the user does not have to fiddle around with jumper 
 only a single cable is needed.
 
 There are many other ST-Link debuggers on the market,
-but none met the design I specified (e.g. doesn't provide the target with power).
+but none could do all the things I want (e.g. doesn't provide the target with power).
 
 > [!WARNING]
 > As mentioned, the shield can provide the debug target power,
