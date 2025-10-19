@@ -53,7 +53,10 @@ For a 3D model, please go to the MFC-R1 tag and export a 3D model using KiCad wi
 >
 > The lesson learned here is to always keep orthogonal routing in mind at all times.
 
-
+> [!TIP]
+> For this PCB, I used a stack-up of PWR/SIG-GND-GND-PWR/SIG.
+> Given how bad the routing was, the PWR pour was cut up a lot.
+> For the next revision, it should probably be GND/SIG-GND-PWR-GND/SIG.
 
 
 
