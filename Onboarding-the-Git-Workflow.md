@@ -57,12 +57,12 @@ we can instead use one of the many [GUI clients](https://git-scm.com/downloads/g
 
 
 
-The best of these options is [SmartGit](https://www.smartgit.dev/download/preview/) because it's cross-platform and, more importantly, it's free!
+The best of these options is [SmartGit](https://www.smartgit.dev/download/) because it's cross-platform and, more importantly, it's free!
 For this tutorial,
-we'll be using SmartGit version 25.1 (which, as of writing, is still in the preview stage).
+we'll be using SmartGit version 25.1.
 So go ahead and download the installer.
 
-<p align="center"><kbd><img src="https://github.com/user-attachments/assets/c5b64c98-cb96-4915-9896-c6fcc7eb4e44" width="600px"></kbd></p>&nbsp;
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/66daf7f3-7616-4f2a-a5ec-ca56cda7bddb" width="600px"></kbd></p>&nbsp;
 
 
 
