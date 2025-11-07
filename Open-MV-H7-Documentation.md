@@ -4,7 +4,7 @@ Welcome to the OpenMV H7 software documentation wiki.
 This wiki will guide you through using the OpenMV H7 camera with Python scripts, the OpenMV IDE, and example projects.
 
 ## Quick Links
-- [CVT: Open MV IDE](CVT%20:%20Open%20MV%20IDE)
+- [CVT: Open MV IDE](CVT%20%3A%20Open%20MV%20IDE)
 - [Camera](Camera)
 - [Micro Python Commands](Micro-Python-Commands)
 - [Tutorials / Examples](Tutorials-Examples)
