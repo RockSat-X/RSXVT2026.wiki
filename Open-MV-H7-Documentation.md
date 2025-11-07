@@ -5,18 +5,18 @@ This wiki will guide you through using the OpenMV H7 camera with Python scripts,
 
 ## Quick Links
 - [IDE](IDE)
-- [Python API Basics](Python-API-Basics)
-- [Core Modules](Core-Modules)
+- [Camera](Camera)
+- [Micro Python Commands](Micro-Python-Commands)
 - [Tutorials / Examples](Tutorials-Examples)
-- [Troubleshooting](Troubleshooting)
 
 
 ---
 
 ## About This Wiki
-- TODO: Add a short description of OpenMV H7 software capabilities.
-- TODO: Add list of key features and supported modules.
-- TODO: Add example use cases.
+- Anything regarding the IDE goes under the IDE link
+- Information regarding the camera goes into the camera page including commands to change how the camera behaves and information about the camera itself
+- Useful functions beyond changing how the camera behaves belong in the Micro Python Commands Section
+- Any cool / useful bits of code / examples belong in the examples section
 
 ---
 
