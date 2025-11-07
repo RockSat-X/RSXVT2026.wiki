@@ -2,7 +2,21 @@
 
 # CVT : Micro Python
 
-This page will cover using MicroPython on the OpenMV H7 camera. Anything universally useful for computer vision or just the micro python language in general can go here
+This page covers MicroPython functions and techniques on the OpenMV H7 camera.
 
----
+## MicroPython Basics
+
+## Sample Scripts
+- TODO: Placeholder for simple example scripts.
+- TODO: Add code snippets for:
+  - Color tracking  
+  - Shape detection  
+  - Motion detection
+
+## Tips and Best Practices
+- TODO: Debugging tips for common issues
+- TODO: Performance and optimization tips.
+
+## Resources
+
 
