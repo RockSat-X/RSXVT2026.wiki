@@ -85,4 +85,13 @@ Only frame sizes supported on the H7+ OV5640 are listed below:
 
 ---
 
+## Other Image settings
+- sensor.get_framsize(int: ) - gets the framsize
+- sensor.set_framerate(int: ) - limits the framerate. Camera will always try to run at max framerate (sensor.get_framerate() > int
+- sensor.set_windowing(Tuple[int int int int] || tuple[int, int]) - essentially digital zoom (sensor.get_windowing) > tuple
+- sensor.set_gainceiling(int) - 2, 4, 8, 16, 32, 64, or 128. Reduces noise in dark images. Useful for sun? (sensor.get_gainceiling) > int
+- sensor.set_brightness(int) -3 to +3. Again could be useful when looking at the sun
+- sensor.set_saturation(int) -3 to + 3
+- sensor.set_quality(0-100) sets compression quality for jpeg
 
+ 
