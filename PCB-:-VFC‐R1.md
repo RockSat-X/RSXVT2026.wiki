@@ -1,0 +1,79 @@
+# Vehicle Flight Computer - Revision 1.
+
+**Designed by Phuc Doan.**
+
+**Tag: :warning:TODO:warning:.**
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/0fc9e556-c526-4b94-8e8e-5538e8b8c385" width="600px"></kbd></p>&nbsp;
+
+> [!IMPORTANT]
+> This PCB has yet to be ordered, assembled, and evaluated completely.
+> More erratas are to be expected, and documentation will be written to compensate for these issues.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Mechanical.
+
+**:warning:TODO:warning:**
+
+
+
+
+
+# Stack Connector.
+
+**:warning:TODO:warning:**
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/a826894e-fa2e-43de-8963-20ecfe99b8eb" height="600px"></kbd></p>&nbsp;
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/8378efa4-074b-4596-902c-47afbf26323b" width="600px"></kbd></p>&nbsp;
+
+
+
+
+
+
+# I/O Connector.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/dac83741-593a-4ec4-a66a-40fedce06c9c" width="600px"></kbd></p>&nbsp;
+
+**:warning:TODO:warning:**
+
+
+
+# STM32 Debug Connector.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/185a3910-9816-46e2-a436-8919ea09366f" width="600px"></kbd></p>&nbsp;
+
+**:warning:TODO:warning:**
+
+
+
+
+# Jumpers.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/631c570d-2a38-48a3-8d1b-aad4b6fd9f0b" width="600px"></kbd></p>&nbsp;
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/edf98ccb-c570-485b-a205-76e38103bf91" width="600px"></kbd></p>&nbsp;
+
+**:warning:TODO:warning:**
+
+
+
+
+# LEDs and Reset Button.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/e3679827-85a8-4454-8e20-b1267490c5be" width="600px"></kbd></p>&nbsp;
+
+**:warning:TODO:warning:**
