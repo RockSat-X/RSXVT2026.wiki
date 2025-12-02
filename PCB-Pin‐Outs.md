@@ -1,5 +1,6 @@
 - [`MFC-R1`](https://github.com/RockSat-X/RSXVT2026/wiki/PCB-:-MFC%E2%80%90R1)
 - [`STS-R1`](https://github.com/RockSat-X/RSXVT2026/wiki/PCB-:-STS%E2%80%90R1)
+- [`VPDS-R1`](https://github.com/RockSat-X/RSXVT2026/wiki/PCB-:-VPDS%E2%80%90R1)
 
 PCB not found in the list above?
 
