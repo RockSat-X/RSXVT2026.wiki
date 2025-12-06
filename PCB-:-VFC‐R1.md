@@ -2,7 +2,7 @@
 
 **Designed by Phuc Doan.**
 
-**Tag: :warning:TODO:warning:.**
+**Tag: [VFC-R1.1](https://github.com/RockSat-X/RSXVT2026/releases/tag/VFC-R1.1).**
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/0fc9e556-c526-4b94-8e8e-5538e8b8c385" width="600px"></kbd></p>&nbsp;
 
