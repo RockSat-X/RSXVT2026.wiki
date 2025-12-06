@@ -10,10 +10,23 @@
 > This PCB has yet to be ordered, assembled, and evaluated completely.
 > More erratas are to be expected, and documentation will be written to compensate for these issues.
 
+---
 
+> [!CAUTION]
+> # Errata: USB-C receptacle `12401548E4#2A` is obsolete and is misrouted.
+>
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/7a9f032f-ed6e-4fe7-a5fc-695670869d11" width="600px"></kbd></p>&nbsp;
+>
+> The USB-C receptacle used for the USB-UART bridge was designed for the `12401548E4#2A`, but this has since been out of production.
+>
+> More critically, the D- and D+ data lines of the receptacle was swapped with the MCP2221A IC's inputs. This has been now addressed in `USB_UART_Bridge (V9)`, but `VFC-R1.1` will have the faulty routing.
+>
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/d8adedca-4dc4-4e5b-82a7-ec85687e1882" width="600px"></kbd></p>&nbsp;
+>
+> Assembled `VFC-R1.1` PCBs should not place components for the USB-UART bridge subcircuit.
+> If evaluation of the USB-UART bridge subcircuit is needed, pads `VBUS`, `GND`, `D+`, and `D-` should be carefully soldered and connected to a stripped USB cable with the other end being a male USB-A.
 
-
-
+---
 
 # Revision 1.1.
 
