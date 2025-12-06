@@ -28,9 +28,11 @@
 
 ---
 
-# Revision 1.1.
-
-**:warning:TODO:warning:**
+> [!IMPORTANT]
+> # Revision 1.1.
+>
+> `VFC-R1` did not account for the vehicle interface I2C lines.
+> `VFC-R1.1` was a quick patch to fix this.
 
 
 
