@@ -2,9 +2,11 @@
 
 **Designed by Phuc Doan.**
 
-**Tag: :warning:TODO:warning:.**
+**Tag: [VPDS-R1](https://github.com/RockSat-X/RSXVT2026/releases/tag/VPDS-R1).**
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/e9f5b8de-6778-4580-8336-ba2e1814cb0f" width="600px"></kbd></p>&nbsp;
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/d84d10f1-1693-44d3-94d1-df6fac7226fe" width="600px"></kbd></p>&nbsp;
 
 > [!IMPORTANT]
 > This PCB has yet to be ordered, assembled, and evaluated completely.
@@ -25,11 +27,11 @@
 
 # Mechanical.
 
-**:warning:TODO:warning:**
+The PCB is 7cm x 7cm with four M3 mounting holes and is meant to be mounted on one of the sides of the CONSat near the batteries.
 
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/d841c007-553e-4a2d-860f-ce9853180d66" width="600px"></kbd></p>&nbsp;
 
-
-
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/b134a975-d8bd-47b8-8a5a-44dfa0e5ebf5" width="600px"></kbd></p>&nbsp;
 
 
 
@@ -41,10 +43,12 @@
 
 # Stepper Motor Connectors.
 
+> [!WARNING]
+> Pin 1 of the 4-pinned connector is on the right.
+
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/ecea98e8-e45f-4842-b791-25a312a90554" width="600px"></kbd></p>&nbsp;
 
-**:warning:TODO:warning:**
-
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/5b7f34d5-19a1-44d3-8b3e-b3a42fa14d42" width="600px"></kbd></p>&nbsp;
 
 
 
@@ -53,9 +57,14 @@
 
 # Voltage Connector.
 
+> [!WARNING]
+> Pin 1 of the 4-pinned connector is on the right.
+
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/414e4e96-51d1-4c35-adbe-42018dbb2c34" width="600px"></kbd></p>&nbsp;
 
-**:warning:TODO:warning:**
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/54278785-35a0-4865-86f8-7275f40da223" width="600px"></kbd></p>&nbsp;
+
+The voltage connector allows access to +3.3V and +5V if needed, but most important of these is the external power supply given by the vehicle interface.
 
 
 
@@ -66,9 +75,15 @@
 
 # Battery Connectors.
 
+> [!CAUTION]
+> The negative (-) ( :black_circle: ) terminal of the battery should be connected to the _**LEFT**_ pin and the positive (+) ( :red_circle: ) be connected to the _**RIGHT**_ pin of the 2-pin connector. Reversing the connection will result in a negative voltage polarity!
+
+> [!TIP]
+> For future revisions, the PCB should have silkscreen clearly denoting the polarity of the connectors.
+
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/16c5cf73-9984-46c2-8750-c7f6122adf69" width="600px"></kbd></p>&nbsp;
 
-**:warning:TODO:warning:**
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/fd9aa8e0-87cb-4681-9812-4c6319deaf45" width="600px"></kbd></p>&nbsp;
 
 
 
@@ -78,9 +93,11 @@
 
 # I/O Connector.
 
+The I/O connector is to provide power and data lines to/from the `VehicleFlightComputer`.
+
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/fe6907e3-f7bd-4ee0-9a2d-8b5b54be0b5f" width="600px"></kbd></p>&nbsp;
 
-**:warning:TODO:warning:**
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/9bafc4f5-9c44-4229-ab54-6a480bf1530d" width="600px"></kbd></p>&nbsp;
 
 
 
@@ -94,7 +111,11 @@
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/1603c5d7-4747-4a11-a8e7-9473023674c2" width="600px"></kbd></p>&nbsp;
 
-**:warning:TODO:warning:**
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/ddb403fe-e915-442f-9efa-0c0a6aae0cfa" width="600px"></kbd></p>&nbsp;
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/240ca413-d676-4163-b13a-889037fa1aaa" width="600px"></kbd></p>&nbsp;
+
+The electrical inhibits are designed so that when the pins are shorted, the corresponding component will be disabled.
 
 
 
