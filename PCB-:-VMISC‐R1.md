@@ -72,8 +72,8 @@ The XIAO-ESP32 should be soldered onto the PCB directly so that the `VehicleFlig
 
 # Miscellaneous Connector.
 
-<p align="center"><kbd><img src="https://github.com/user-attachments/assets/441ffa72-0478-4bc5-92ef-2a63190b95c2" width="600px"></kbd></p>&nbsp;
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/77e5eb0c-7d0a-460d-a47a-ebf98c2524c9" height="600px"></kbd></p>&nbsp;
 
-<p align="center"><kbd><img src="https://github.com/user-attachments/assets/77e5eb0c-7d0a-460d-a47a-ebf98c2524c9" width="600px"></kbd></p>&nbsp;
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/441ffa72-0478-4bc5-92ef-2a63190b95c2" width="600px"></kbd></p>&nbsp;
 
 The miscellaneous connector is used for connecting the vehicle interface I2C lines (introduced in `VMISC-R1.1`). Future revisions may use the remaining unused pins.
