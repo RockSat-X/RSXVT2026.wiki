@@ -67,3 +67,13 @@ The PCB is 5cm x 5cm with two M3 mounting holes. Two rows of 17 pin headers secu
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/fc6db75d-5d53-4cb2-8bca-b0f4a689a38a" width="600px"></kbd></p>&nbsp;
 
 The XIAO-ESP32 should be soldered onto the PCB directly so that the `VehicleFlightComputer` can reset the ESP32, but if needed, through-hole pins can be used instead.
+
+
+
+# Miscellaneous Connector.
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/441ffa72-0478-4bc5-92ef-2a63190b95c2" width="600px"></kbd></p>&nbsp;
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/77e5eb0c-7d0a-460d-a47a-ebf98c2524c9" width="600px"></kbd></p>&nbsp;
+
+The miscellaneous connector is used for connecting the vehicle interface I2C lines (introduced in `VMISC-R1.1`). Future revisions may use the remaining unused pins.
