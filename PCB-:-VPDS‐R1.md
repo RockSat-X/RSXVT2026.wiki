@@ -125,7 +125,17 @@ The electrical inhibits are designed so that when the pins are shorted, the corr
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/607c8dae-f143-4f86-9dbb-4c6c12e66499" width="600px"></kbd></p>&nbsp;
 
-**:warning:TODO:warning:**
+- `VREF` (blue) : The `VREF` pin of the TMC2209 ICs; can be left floating, but for debugging purposes, can be soldered to and set to a specific voltage value.
+
+- `MS1` / `MS2` (red) : The `MS1/AD0` and `MS2/AD1` pins per TMC2209 ICs. Because a single UART data line is shared between all three TMC2209s, each IC should have a different `MS1`/`MS2` configuration to ensure each have a unique address.
+
+- `UART` (green) : Solder pad for inspecting the UART data line.
+
+- `DIAG` (orange) : Solder pad for inspecting the `DIAG` pin per TMC2209 IC.
+
+- `SPREAD` (yellow) : Can be left floating, but if needed, can be shorted to activate the `SPREAD` pin of the TMC2209 ICs.
+
+- `GND` (purple) : When the `VehiclePowerDistributionSystem` PCB is mounted to the CONSat, the chassis can be grounded when this solder jumper is shorted; this can improve noise characteristics, but sometimes, so this is why it's configurable here.
 
 
 
@@ -135,4 +145,8 @@ The electrical inhibits are designed so that when the pins are shorted, the corr
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/d1db8d04-329a-4065-9dde-787aac926ddf" width="600px"></kbd></p>&nbsp;
 
-**:warning:TODO:warning:**
+- `EXTERNAL POWER` (pink) : Indicates if there's external power coming from the vehicle interface.
+
+- `BATTERY ENABLED` (green) : Indicates if the battery load-switch is enabled (i.e. we're using battery power).
+
+- `STEP-X`, `STEP-Y`, `STEP-Z` (blue) : Indicates when a step signal is sent to per TMC2209 ICs.
