@@ -60,7 +60,7 @@ rerunning the build system with `<CTRL-SHIFT-B>` should finally be successful!
 
 
 Now,
-if you're someone who has a Nucleo-H533RE or Nucleo-H7S3L8 board on hand,
+if you're someone who has a Nucleo-H533RE board on hand,
 it's time to begin flashing and debugging!
 But _**before you plug in your board**_,
 let's go over some common issues you might come across.
@@ -110,7 +110,7 @@ is by going to the `.vscode/settings.json` file
 and filling out the `TARGET` field
 with the name of the target.
 For our tutorial,
-this will be `"SandboxNucleoH533RE"` or `"SandboxNucleoH7S3L8"` depending on what board you have.
+this will be `"SandboxNucleoH533RE"`.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/b1de5189-1dd9-48e1-8ef9-aa1813c56ab3" width="600px"></kbd></p>&nbsp;
 
