@@ -6,8 +6,17 @@
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/b9d97118-4528-4516-9347-21e9c31f779b" width="600px"></kbd></p>&nbsp;
 
-> [!IMPORTANT]
-> This PCB has yet to be ordered, assembled, and evaluated completely. More erratas are to be expected, and documentation will be written to compensate for these issues.
+<p align="center">
+<kbd><img src="https://github.com/user-attachments/assets/a50724e0-625b-4d5c-ba97-b202557fd82a" width="300px"></kbd>
+<kbd><img src="https://github.com/user-attachments/assets/e60edda5-04dd-4dcf-b3c0-230f3fd738ca" width="300px"></kbd>
+</p>&nbsp;
+
+
+<p align="center"><kbd><img src="https://github.com/user-attachments/assets/b8a93391-c595-42a9-86dd-e88405db2607" width="600px"></kbd></p>&nbsp;
+
+> [!TIP]
+> No known issues with the ST-Link Shield PCB.
+
 
 
 
@@ -68,6 +77,7 @@ The `RESET` button puts the debug target into reset when pressed.
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/64755caa-29ff-447e-9dd7-578235bf804b" height="600px"></kbd></p>&nbsp;
 
 The additional 2.4mm pins for +3.3V and GND are given to make measurements easier.
+These can also be where an external power-supply be connected.
 
 
 # Power LED.
