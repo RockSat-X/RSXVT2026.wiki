@@ -13,6 +13,36 @@
 > More erratas are to be expected, and documentation will be written to compensate for these issues.
 
 
+---
+
+# Erratas.
+
+> [!CAUTION]
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/a0f337e9-131d-47f7-b7dd-ef0d14dc7b15" width="600px"></kbd></p>&nbsp;
+>
+> The series resistor and pull-up resistor for the UART line of the TMC2209s are too large.
+> The series resistor `R3` should be abut 100 ohms and the pull-up resistor `R16` be about 1000 ohms.
+> These values will allow UART communication to work properly at +3.3V logic.
+
+> [!CAUTION]
+>
+> The ribbon I/O connector for this revision (`FFC2B28-24-G`) worked, but is not very mechanically strong.
+> The cable can be inserted and locked into place, but the depth of insertion is not very deep.
+> Furthermore, the locking mechanism is made of a small piece of plastic, which I myself broke.
+>
+> For future revisions, a larger ribbon connector should be used.
+
+> [!CAUTION]
+>
+> This revision has the ribbon connector awfully close the battery connector,
+> which makes latching and unlatching the connector difficult.
+> The next revision should account for this.
+
+> [!CAUTION]
+>
+> For proper operation, the `VREF` solder pad should be connected to +3.3V so that the TMC2209 ICs operate properly.
+>
+> For future revisions, `VREF` should be tied to +3.3V with a pull-up resistor rather than be left floating.
 
 
 
@@ -104,9 +134,6 @@ The I/O connector is to provide power and data lines to/from the `VehicleFlightC
 
 
 
-
-
-
 # Electrical Inhibits.
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/1603c5d7-4747-4a11-a8e7-9473023674c2" width="600px"></kbd></p>&nbsp;
@@ -136,6 +163,7 @@ The electrical inhibits are designed so that when the pins are shorted, the corr
 - `SPREAD` (yellow) : Can be left floating, but if needed, can be shorted to activate the `SPREAD` pin of the TMC2209 ICs.
 
 - `GND` (purple) : When the `VehiclePowerDistributionSystem` PCB is mounted to the CONSat, the chassis can be grounded when this solder jumper is shorted; this can improve noise characteristics, but sometimes, so this is why it's configurable here.
+
 
 
 
