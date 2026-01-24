@@ -15,6 +15,44 @@
 
 ---
 
+# Erratas.
+
+> [!CAUTION]
+>
+> The ribbon I/O connector for this revision (`FFC2B28-24-G`) worked, but is not very mechanically strong.
+> The cable can be inserted and locked into place, but the depth of insertion is not very deep.
+> Furthermore, the locking mechanism is made of a small piece of plastic, which I myself broke.
+>
+> For future revisions, a larger ribbon connector should be used.
+
+> [!CAUTION]
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/d8fa8a47-7440-4b7a-a938-1c7246bd3716" width="600px"></kbd></p>&nbsp;
+>
+> The pin-out for the S8050 is wrong on the PCB.
+> This is due to the fact that KiCad's symbol for the S8050 was for the TO-92 footprint,
+> but the SOT-23 footprint used on the PCB has a different pin numbering order.
+>
+> The transistor should not be placed as it's also completely unnecessary for the `AST1109MLTRQ` since it draws so little current.
+> The `R16` and `R17` resistors are also too large.
+> For future revisions,
+> the two resistors should be 0 ohms (short) and 1000 ohms.
+
+> [!CAUTION]
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/e72444dc-11f3-4dfc-9413-d5cc774d2f8f" width="600px"></kbd></p>&nbsp;
+>
+> The series resistors are not helpful and should be omitted.
+>
+> More importantly, a pull-up resistor for the `CMD` and `DAT0` should be accounted for in the next revision.
+> As of now, using the MCU's GPIO's internal pull-up resistor is sufficient.
+
+> [!CAUTION]
+> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/945bd84b-ecf2-428d-becc-27fafc41ed40" width="600px"></kbd></p>&nbsp;
+>
+> LED is too bright. Use larger resistor such as 10,000 ohms instead.
+
+
+---
+
 > [!IMPORTANT]
 > # Revision 1.1: Missing vehicle interface I2C lines.
 >
