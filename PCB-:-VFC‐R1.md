@@ -53,11 +53,6 @@
 > More importantly, a pull-up resistor for the `CMD` and `DAT0` should be accounted for in the next revision.
 > As of now, using the MCU's GPIO's internal pull-up resistor is sufficient.
 
-> [!CAUTION]
-> <p align="center"><kbd><img src="https://github.com/user-attachments/assets/945bd84b-ecf2-428d-becc-27fafc41ed40" width="600px"></kbd></p>&nbsp;
->
-> LED is too bright. Use larger resistor such as 10,000 ohms instead.
-
 
 ---
 
