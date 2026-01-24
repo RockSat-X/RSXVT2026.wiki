@@ -38,6 +38,14 @@
 > the two resistors should be 0 ohms (short) and 1000 ohms.
 
 > [!CAUTION]
+>  <p align="center"><kbd><img src="https://github.com/user-attachments/assets/d26b483b-488a-4aea-a022-6782ac7228a5" width="600px"></kbd></p>&nbsp;
+>
+> The uSD connector could potentially short power and ground when unlatched.
+> This does not pose a flight risk, but can be a risk during development.
+>
+> This can be fixed by taping the top of the connector so it won't be conductive.
+
+> [!CAUTION]
 > <p align="center"><kbd><img src="https://github.com/user-attachments/assets/e72444dc-11f3-4dfc-9413-d5cc774d2f8f" width="600px"></kbd></p>&nbsp;
 >
 > The series resistors are not helpful and should be omitted.
