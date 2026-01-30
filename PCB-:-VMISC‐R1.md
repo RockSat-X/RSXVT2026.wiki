@@ -8,10 +8,21 @@
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/1c76367a-3373-43f6-adc8-a4e8cf946cef" width="600px"></kbd></p>&nbsp;
 
-> [!IMPORTANT]
-> This PCB has yet to be ordered, assembled, and evaluated completely.
-> More erratas are to be expected, and documentation will be written to compensate for these issues.
 
+---
+
+# Erratas.
+
+> [!CAUTION]
+>
+> Originally, the ESP32 was to be communicated via SPI,
+> but due to conflicts with the LoRa module,
+> UART is used instead.
+> However, the pin-out and routing did not account for this change.
+>
+> As a temporary fix,
+> `vn100_uart_tx` can be used for the UART-RX pin of the ESP32-XIAO-S3,
+> as `vn100_uart_tx` is no longer used for its original purpose.
 
 ---
 
