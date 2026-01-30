@@ -8,10 +8,6 @@
 
 <p align="center"><kbd><img src="https://github.com/user-attachments/assets/9f5ae530-38af-41d1-881d-4c4f565e0582" width="600px"></kbd></p>&nbsp;
 
-> [!IMPORTANT]
-> This PCB has yet to be ordered, assembled, and evaluated completely.
-> More erratas are to be expected, and documentation will be written to compensate for these issues.
-
 
 ---
 
@@ -53,6 +49,13 @@
 > More importantly, a pull-up resistor for the `CMD` and `DAT0` should be accounted for in the next revision.
 > As of now, using the MCU's GPIO's internal pull-up resistor is sufficient.
 
+> [!CAUTION]
+>
+> The USB-UART bridge has been deprecated because it has been
+> found to not be useful for development, testing, or the final experiment.
+> It will not be incorporated in future revisions.
+>
+> Whether or not the design in this revision works has not been tested.
 
 ---
 
