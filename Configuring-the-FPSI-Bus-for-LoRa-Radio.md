@@ -10,7 +10,7 @@ The following pin assignments must be made for the ESP32 and SX1262 to communica
 ## Initializing FSPI
 1. Include the SPI Library through `#include <SPI.h>`.
 2. Create an instance of the SPI Class and call the free SPI (FSPI) controller peripheral (the SPI holds multiple controllers) `SPIClass fspi(FSPI)`.
-3. Include the fspi as a parameter when initializing the LoRa radio packet module `static SX1262 packet_lora_radio = new Module(41, 39, 42, 40, fspi)` or you can add it using `packet_lora_radio.setSPI(fspi)`.
+3. Include the fspi as the last parameter when initializing the LoRa radio packet module `static SX1262 packet_lora_radio = new Module(41, 39, 42, 40, fspi)` or you can add it using `packet_lora_radio.setSPI(fspi)`.
 4. Finally, start the SPI using `fspi.begin(36, 37, 35, 41)`. This assigns the SX1262 signals (SCK, MISO, MOSI, and NSS) to specific GPIO pins of the ESP32S3.
 5. Optional: To check if the radio is being configured correctly, you can check if `packet_lora_radio.begin() == RADIOLIB_ERR_NONE`.
 
