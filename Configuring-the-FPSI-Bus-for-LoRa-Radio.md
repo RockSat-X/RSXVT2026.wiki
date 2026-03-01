@@ -1,6 +1,6 @@
 # SPI
 
-A part of initializing the LoRa radio for the ESP32-S3 is configuring the SPI pins for the board. The reason for this is because the ESP32-S3 has a fully matrix-routable GPIO system, so any SPI signal can be assigned to almost any GPIO pin. However, the Wio-SX1262 has pre-mapped pins, so they need to be configured them accordingly. *Note that this is only specific to the ESP32S3 and other ESP models typically come with physically configured GPIO pins for the SPI. Also, there is a software issue where desktops/pcs can initialize the LoRa without this fspi fix but laptops can't without it.*
+A part of initializing the LoRa radio for the ESP32-S3 is configuring the SPI pins for the board. The reason for this is because the ESP32-S3 has a fully matrix-routable GPIO system, so any SPI signal can be assigned to almost any GPIO pin. However, the Wio-SX1262 has pre-mapped pins, so they need to be configured them accordingly. *Note that this is only specific to the ESP32S3 and other ESP models typically come with physically configured GPIO pins for the SPI. Also, there is a software issue where desktops/pcs can initialize the LoRa without this fspi fix but laptops can't without it so I would encourage trying to initialize LoRa before using this first.*
 
 The following pin assignments must be made for the ESP32 and SX1262 to communicate through the SPI bus.
 
